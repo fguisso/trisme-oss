@@ -1,12 +1,12 @@
-# Autoria e avisos de terceiros
+# Credits and third-party notices
 
-Copyright (C) 2026 Fernando Guisso e colaboradores.
+Copyright (C) 2026 Fernando Guisso and contributors.
 
-- Fernando Guisso iniciou e mantém o Trisme. [fguisso](https://github.com/fguisso)
-- Roz contribuiu com o suporte ao iOS, as proteções de backup, as tarefas do mise e a automação de release Android. [roziscoding](https://github.com/roziscoding)
+- Fernando Guisso started and maintains Trisme. [fguisso](https://github.com/fguisso)
+- Roz contributed iOS support, backup protections, mise tasks, and Android release automation. [roziscoding](https://github.com/roziscoding)
 
-Partes da configuração e dos pontos de entrada de Android e iOS vieram dos templates do Flutter. [Licença BSD de 3 cláusulas do Flutter](licenses/Flutter-BSD-3-Clause.txt)
+Parts of the Android and iOS configuration and entry points came from the Flutter templates. [Flutter BSD 3-Clause license](licenses/Flutter-BSD-3-Clause.txt)
 
-A fonte Roboto usada nos goldens de teste é distribuída com sua licença Apache 2.0. [Licença da fonte](test/fonts/LICENSE.txt)
+The Roboto font used in golden tests is distributed under the Apache License 2.0. [Roboto license](test/fonts/LICENSE.txt)
 
-O arquivo `pubspec.lock` fixa as versões dos pacotes Dart e Flutter. As licenças dos pacotes permanecem com os respectivos projetos. [Inventário das dependências](docs/dependencies.json)
+The `pubspec.lock` file pins the Dart and Flutter package versions. Each package retains its own license. [Dependency inventory](docs/dependencies.json)

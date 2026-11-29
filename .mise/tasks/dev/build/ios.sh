@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-#MISE description="Gera o app iOS de release (requer macOS)"
+#MISE description="Build the iOS release app (requires macOS)"
 #MISE wait_for=["dev:build:android"]
 #MISE sources=[
 #MISE   "mise.toml",
@@ -19,7 +19,7 @@
 set -euo pipefail
 
 if [[ "$(uname -s)" != "Darwin" ]]; then
-  echo "dev:build:ios precisa de macOS com Xcode." >&2
+  echo "dev:build:ios requires macOS with Xcode." >&2
   exit 1
 fi
 

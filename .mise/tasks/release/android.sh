@@ -1,23 +1,22 @@
 #!/usr/bin/env bash
-#MISE description="Gera o APK assinado de uma versão publicada"
-#USAGE arg "<version>" help="Versão no formato MAJOR.MINOR.PATCH"
+#MISE description="Build a signed APK for a release"
+#USAGE arg "<version>" help="Version in MAJOR.MINOR.PATCH format"
 set -euo pipefail
 
 version="${usage_version?}"
 
 if [[ ! "$version" =~ ^([0-9]+)\.([0-9]+)\.([0-9]+)$ ]]; then
-  echo "Versão inválida: $version" >&2
+  echo "Invalid version: $version" >&2
   exit 1
 fi
 
-# Sem a chave fixa o Gradle assinaria com a chave de debug, e o Android
-# recusaria o APK como atualização das instalações existentes.
+# Release updates require the same signing key as the installed app.
 if [[ ! -f android/key.properties ]]; then
-  echo "android/key.properties não encontrado" >&2
+  echo "android/key.properties is missing" >&2
   exit 1
 fi
 
-# Três dígitos por parte mantêm o versionCode sempre crescente.
+# Reserve three digits each for the minor and patch numbers.
 build_number=$((BASH_REMATCH[1] * 1000000 + BASH_REMATCH[2] * 1000 + BASH_REMATCH[3]))
 
 flutter build apk --release -t lib/main.dart \

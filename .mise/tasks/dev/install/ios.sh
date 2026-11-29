@@ -1,17 +1,17 @@
 #!/usr/bin/env bash
-#MISE description="Instala no aparelho o app iOS já buildado (requer macOS)"
+#MISE description="Install the built iOS app on a device (requires macOS)"
 #MISE sources=["build/ios/iphoneos/Runner.app/**/*"]
 set -euo pipefail
 
 app="build/ios/iphoneos/Runner.app"
 
 if [[ "$(uname -s)" != "Darwin" ]]; then
-  echo "dev:install:ios precisa de macOS com Xcode." >&2
+  echo "dev:install:ios requires macOS with Xcode." >&2
   exit 1
 fi
 
 if [[ ! -d "$app" ]]; then
-  echo "$app não existe. Rode: mise run dev:build:ios" >&2
+  echo "$app is missing. Run mise run dev:build:ios." >&2
   exit 1
 fi
 

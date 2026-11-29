@@ -1,5 +1,5 @@
 name: hermes_droid
-description: Trisme, cliente móvel para o seu Hermes Agent.
+description: Trisme, a mobile client for your Hermes Agent.
 publish_to: none
 version: 1.0.0+1000000
 environment:

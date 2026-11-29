@@ -1,9 +1,9 @@
-# Ícone do Trisme
+# Trisme icon
 
-O ícone usa um retrato de Hermes Trismegisto com um globo armilar. O desenho foi vetorizado para os recursos Android.
+The icon depicts Hermes Trismegistus with an armillary sphere. The artwork was converted to vectors for the Android resources.
 
-- `hermes-symbol.svg` é o vetor editável. A versão branca fica em `hermes-symbol-white.svg`.
-- `hermes-app-icon.svg` usa azul-petróleo e dourado, com margem para as máscaras do Android.
-- Os PNGs deste diretório mostram o ícone e o símbolo em diferentes fundos.
+- `hermes-symbol.svg` is the editable vector. The white variant is in `hermes-symbol-white.svg`.
+- `hermes-app-icon.svg` uses dark teal and gold, with padding for Android's icon masks.
+- The PNG files in this directory show the icon and symbol against different backgrounds.
 
-Execute `python3 tool/generate_brand_assets.py` para atualizar os vetores derivados e os recursos Android. A versão para iOS fica no catálogo de ícones em `ios/Runner/Assets.xcassets`.
+Run `python3 tool/generate_brand_assets.py` to update the derived vectors and Android resources. The iOS icon is in the asset catalog at `ios/Runner/Assets.xcassets`.

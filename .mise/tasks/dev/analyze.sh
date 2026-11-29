@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-#MISE description="Roda a análise estática"
+#MISE description="Run static analysis"
 set -euo pipefail
 
 flutter analyze

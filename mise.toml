@@ -1,4 +1,4 @@
 [tools]
-# Manter igual ao .fvmrc.
+# Keep this version in sync with .fvmrc.
 flutter = "3.47.9"
 java = "temurin-17"

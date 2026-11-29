@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-#MISE description="Executa o app em um dispositivo"
+#MISE description="Run the app on a device"
 #MISE raw=true
-#USAGE arg "<device>" help="ID do dispositivo, listado por flutter devices"
+#USAGE arg "<device>" help="Device ID shown by flutter devices"
 set -euo pipefail
 
 flutter run -d "${usage_device?}"

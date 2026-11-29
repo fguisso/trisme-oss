@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-#MISE description="Gera o APK de release"
+#MISE description="Build the release APK"
 #MISE sources=[
 #MISE   "mise.toml",
 #MISE   "pubspec.yaml",
