@@ -14,6 +14,14 @@ Trisme is a Flutter client for chatting with your Hermes Agent on Android and iO
 
 Download the signed Android APK from the releases page. [GitHub Releases](https://github.com/fguisso/trisme-oss/releases)
 
+## Screenshots
+
+These screenshots use fictional conversations from the app's UI tests.
+
+| Light theme | Dark theme | Conversation sidebar |
+| :---: | :---: | :---: |
+| <img src="test/golden/conversation-light.png" width="220" alt="A sample conversation with a code block in the light theme"> | <img src="test/golden/conversation-dark.png" width="220" alt="The same sample conversation in the dark theme"> | <img src="test/golden/session-drawer.png" width="220" alt="The sidebar with a sample recent conversation and shortcuts to Skills and Crons"> |
+
 ## Connecting to Hermes
 
 Make sure your device can reach your Hermes dashboard and API. Tap **Connect to Hermes** (**Conectar ao Hermes**) and enter the URL, username, password, and profile. Use HTTPS with a valid certificate. For HTTP, the app asks for confirmation for the specified origin. Once connected, open or start a conversation.
