@@ -2,7 +2,7 @@
 
 ## Testes
 
-Rode `flutter analyze` e `flutter test --exclude-tags=golden` em Linux. No macOS, `flutter test` inclui os goldens, que comparam imagens geradas com conversas e dados fictícios. O workflow de verificação também compila o APK Android e o app iOS para simulador.
+Rode `flutter analyze` e `flutter test --exclude-tags=golden` em Linux. No macOS, `flutter test` inclui os goldens, que comparam imagens geradas com conversas e dados fictícios. A comparação local exige imagens idênticas. O CI do macOS permite até 0,3% de pixels diferentes para acomodar diferenças de renderização do runner. O workflow também compila o APK Android e o app iOS para simulador.
 
 Os testes Flutter podem abrir conexões em loopback para simular o Hermes. Use hosts reservados como `hermes.example` nos exemplos e prefira dados sintéticos para mensagens, anexos e credenciais de fixture.
 
