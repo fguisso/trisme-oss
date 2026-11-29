@@ -62,14 +62,14 @@ Edite `assets/brand/hermes-symbol.svg` e execute `python3 tool/generate_brand_as
 
 ## Publicação Android
 
-O workflow `Release Android` publica uma versão a partir de uma tag `vMAJOR.MINOR.PATCH`. A versão em `pubspec.yaml` e o valor padrão em `lib/app_version.dart` acompanham a tag. Use `MAJOR * 1000000 + MINOR * 1000 + PATCH` como build number.
+O workflow `Release Android` é acionado quando uma tag `vMAJOR.MINOR.PATCH` chega ao GitHub. A versão em `pubspec.yaml` deve corresponder à tag e ao build number calculado por `MAJOR * 1000000 + MINOR * 1000 + PATCH`. O valor padrão de `lib/app_version.dart` acompanha a versão para builds locais.
 
-Configure os secrets `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD` e `ANDROID_KEY_ALIAS` no GitHub. A senha deve ser a mesma para o keystore e a chave. Quem mantém as versões oficiais deve usar a mesma chave para assinar atualizações. Mantenha uma cópia segura dela para evitar perda de acesso às atualizações Android.
+Configure os secrets `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD` e `ANDROID_KEY_ALIAS` no ambiente `android-release` do GitHub Actions. A senha do keystore deve ser igual à senha da chave. Use a mesma chave para assinar atualizações.
 
-Valide o commit, publique a tag e inicie o workflow.
+Para iniciar o workflow com uma tag publicada anteriormente, execute a partir de `main`.
 
 ```sh
-gh workflow run release-android.yml --ref v1.0.0
+gh workflow run release-android.yml --ref main -f tag=v1.0.0
 ```
 
-O workflow anexa o APK assinado a uma GitHub Release da mesma tag. A página da versão oferece o código-fonte correspondente.
+O workflow compila o commit da tag, verifica a assinatura e a versão do APK e anexa `trisme-<versão>.apk` à GitHub Release da mesma tag. A página da versão oferece o código-fonte correspondente.

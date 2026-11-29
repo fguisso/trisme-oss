@@ -12,6 +12,8 @@ Trisme é um cliente Flutter para conversar com o seu Hermes Agent no Android e 
 - Anexos, rascunhos, Markdown, gravação de voz e transcrição pelo Hermes.
 - Gerenciamento de perfis, skills, modelos, agendamentos e canais conforme os recursos da sua instância.
 
+Baixe o APK assinado na página de versões. [GitHub Releases](https://github.com/fguisso/trisme-oss/releases)
+
 ## Conexão
 
 Tenha uma instância do Hermes com dashboard e API acessíveis pelo seu aparelho. Abra **Conectar ao Hermes** e informe a URL, usuário, senha e perfil. Use HTTPS com certificado válido. Para HTTP, o app pede confirmação para a origem informada. Abra ou crie uma conversa após conectar.
