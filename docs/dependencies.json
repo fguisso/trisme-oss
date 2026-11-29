@@ -1,0 +1,830 @@
+[
+  {
+    "package": "android_file_picker",
+    "version": "2.1.3",
+    "license": "MIT",
+    "license_sha256": "12f7222de745bab3710ba88b59f33484ca423aa5e1deac9e56ed946706d5abab"
+  },
+  {
+    "package": "args",
+    "version": "2.7.0",
+    "license": "BSD-style",
+    "license_sha256": "dfb09c74e29386cd3e2719f32d4995d59526179753931d31840757c77fbf2791"
+  },
+  {
+    "package": "async",
+    "version": "2.13.1",
+    "license": "BSD-style",
+    "license_sha256": "ff15faa32a2e638107b7789592b14426162a75ba620044ee2340a20ec6ce5e73"
+  },
+  {
+    "package": "audio_session",
+    "version": "0.2.4",
+    "license": "MIT",
+    "license_sha256": "2568490c678ba27cc8a405238637c4ba76adc632232f05dc1c36cbf59381dba4"
+  },
+  {
+    "package": "boolean_selector",
+    "version": "2.1.2",
+    "license": "BSD-style",
+    "license_sha256": "b71519245009a3b8f126196a5408ec031e216e8e0d985085958c6543f82a8a2a"
+  },
+  {
+    "package": "characters",
+    "version": "1.4.1",
+    "license": "BSD-style",
+    "license_sha256": "0371d1da6a57fb791db29d29b95333429205f51f3cb2eb3a0c12d91838a38744"
+  },
+  {
+    "package": "clock",
+    "version": "1.1.3",
+    "license": "Apache-2.0",
+    "license_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+  },
+  {
+    "package": "code_assets",
+    "version": "1.2.1",
+    "license": "BSD-style",
+    "license_sha256": "21ae23b0b9ff67a2dc75ab085d1e8db8ac548c5faf370af17f28dd2ef3b52b7b"
+  },
+  {
+    "package": "collection",
+    "version": "1.19.1",
+    "license": "BSD-style",
+    "license_sha256": "ff15faa32a2e638107b7789592b14426162a75ba620044ee2340a20ec6ce5e73"
+  },
+  {
+    "package": "cross_file",
+    "version": "0.3.5+5",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "crypto",
+    "version": "3.0.8",
+    "license": "BSD-style",
+    "license_sha256": "ad6a71997da90924b2cfb1fb47ec46537f70faf469efe016168794ae45ed6888"
+  },
+  {
+    "package": "cupertino_ui",
+    "version": "1.1.6",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "dbus",
+    "version": "0.8.0",
+    "license": "MPL-2.0",
+    "license_sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5"
+  },
+  {
+    "package": "dio",
+    "version": "5.11.1",
+    "license": "MIT",
+    "license_sha256": "0b4d36faa9f74d67c3b7e082fc860c643b41f5bb14b4d262fe9c3559c88992b7"
+  },
+  {
+    "package": "dio_web_adapter",
+    "version": "2.2.2",
+    "license": "MIT",
+    "license_sha256": "0b4d36faa9f74d67c3b7e082fc860c643b41f5bb14b4d262fe9c3559c88992b7"
+  },
+  {
+    "package": "fake_async",
+    "version": "1.3.3",
+    "license": "Apache-2.0",
+    "license_sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+  },
+  {
+    "package": "ffi",
+    "version": "2.2.0",
+    "license": "BSD-style",
+    "license_sha256": "0371d1da6a57fb791db29d29b95333429205f51f3cb2eb3a0c12d91838a38744"
+  },
+  {
+    "package": "ffi_leak_tracker",
+    "version": "0.1.2",
+    "license": "BSD-style",
+    "license_sha256": "332f290333e64ed007b4f59aeeebd8fd3ceaadfbfa226a6cf2a3ab1583281624"
+  },
+  {
+    "package": "file",
+    "version": "7.0.1",
+    "license": "BSD-style",
+    "license_sha256": "f6df86b1412172537273e8e80ee2fb8a66aa7307ce0b39ea5ddab47ca41b8c49"
+  },
+  {
+    "package": "file_picker",
+    "version": "13.3.2",
+    "license": "MIT",
+    "license_sha256": "6278994817bd65fa32404e53c3a62a09d824d3f9a71f7fadcaca3e4f02641d66"
+  },
+  {
+    "package": "file_picker_darwin",
+    "version": "2.4.2",
+    "license": "MIT",
+    "license_sha256": "12f7222de745bab3710ba88b59f33484ca423aa5e1deac9e56ed946706d5abab"
+  },
+  {
+    "package": "file_picker_linux",
+    "version": "2.0.3",
+    "license": "MIT",
+    "license_sha256": "12f7222de745bab3710ba88b59f33484ca423aa5e1deac9e56ed946706d5abab"
+  },
+  {
+    "package": "file_picker_platform_interface",
+    "version": "4.2.0",
+    "license": "MIT",
+    "license_sha256": "12f7222de745bab3710ba88b59f33484ca423aa5e1deac9e56ed946706d5abab"
+  },
+  {
+    "package": "file_picker_web",
+    "version": "4.2.0",
+    "license": "MIT",
+    "license_sha256": "12f7222de745bab3710ba88b59f33484ca423aa5e1deac9e56ed946706d5abab"
+  },
+  {
+    "package": "file_selector_linux",
+    "version": "0.9.4+1",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "file_selector_macos",
+    "version": "0.9.5+2",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "file_selector_platform_interface",
+    "version": "2.7.0",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "file_selector_windows",
+    "version": "0.9.3+6",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "fixnum",
+    "version": "1.1.1",
+    "license": "BSD-style",
+    "license_sha256": "ff0b91d4f3c32b25cb6ec84985e8da89b0ba2a2b2f7eef353cda5e5423a20390"
+  },
+  {
+    "package": "flutter",
+    "version": "0.0.0",
+    "license": "BSD-style",
+    "license_sha256": "a598db94b6290ffbe10b5ecf911057b6a943351c727fdda9e5f2891d68700a20"
+  },
+  {
+    "package": "flutter_lints",
+    "version": "6.0.0",
+    "license": "BSD-style",
+    "license_sha256": "89519eca6f7b9529b35bdddd623a58c3af06a88c458dbd6531ddb4675acf75a9"
+  },
+  {
+    "package": "flutter_localizations",
+    "version": "0.0.0",
+    "license": "BSD-style",
+    "license_sha256": "a598db94b6290ffbe10b5ecf911057b6a943351c727fdda9e5f2891d68700a20"
+  },
+  {
+    "package": "flutter_markdown",
+    "version": "0.7.7+1",
+    "license": "BSD-style",
+    "license_sha256": "89519eca6f7b9529b35bdddd623a58c3af06a88c458dbd6531ddb4675acf75a9"
+  },
+  {
+    "package": "flutter_plugin_android_lifecycle",
+    "version": "2.0.35",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "flutter_riverpod",
+    "version": "3.5.0",
+    "license": "MIT",
+    "license_sha256": "757d9c09a9a2a701144328c0fd596234ea287ff62952b39cd22f9ad4caed1171"
+  },
+  {
+    "package": "flutter_secure_storage",
+    "version": "11.2.0",
+    "license": "BSD-style",
+    "license_sha256": "55dafb084270616f95b9bea53654adda8bdcad95c022a83c4cf8769073f829fa"
+  },
+  {
+    "package": "flutter_secure_storage_darwin",
+    "version": "0.4.3",
+    "license": "BSD-style",
+    "license_sha256": "3754c516086c62307896512b68024837bee5d2bea42a55cfd03f7448b92b06c8"
+  },
+  {
+    "package": "flutter_secure_storage_linux",
+    "version": "3.0.3",
+    "license": "BSD-style",
+    "license_sha256": "55dafb084270616f95b9bea53654adda8bdcad95c022a83c4cf8769073f829fa"
+  },
+  {
+    "package": "flutter_secure_storage_platform_interface",
+    "version": "2.1.1",
+    "license": "BSD-style",
+    "license_sha256": "55dafb084270616f95b9bea53654adda8bdcad95c022a83c4cf8769073f829fa"
+  },
+  {
+    "package": "flutter_secure_storage_web",
+    "version": "2.1.1",
+    "license": "BSD-style",
+    "license_sha256": "55dafb084270616f95b9bea53654adda8bdcad95c022a83c4cf8769073f829fa"
+  },
+  {
+    "package": "flutter_secure_storage_windows",
+    "version": "4.2.2",
+    "license": "BSD-style",
+    "license_sha256": "55dafb084270616f95b9bea53654adda8bdcad95c022a83c4cf8769073f829fa"
+  },
+  {
+    "package": "flutter_test",
+    "version": "0.0.0",
+    "license": "BSD-style",
+    "license_sha256": "a598db94b6290ffbe10b5ecf911057b6a943351c727fdda9e5f2891d68700a20"
+  },
+  {
+    "package": "flutter_web_plugins",
+    "version": "0.0.0",
+    "license": "BSD-style",
+    "license_sha256": "a598db94b6290ffbe10b5ecf911057b6a943351c727fdda9e5f2891d68700a20"
+  },
+  {
+    "package": "go_router",
+    "version": "18.1.3",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "hooks",
+    "version": "2.0.2",
+    "license": "BSD-style",
+    "license_sha256": "21ae23b0b9ff67a2dc75ab085d1e8db8ac548c5faf370af17f28dd2ef3b52b7b"
+  },
+  {
+    "package": "http",
+    "version": "1.6.0",
+    "license": "BSD-style",
+    "license_sha256": "3c32b53167c7dae9190c38dab5dd9fe1789c53623ebc7d1babcb29914c5b3f16"
+  },
+  {
+    "package": "http_parser",
+    "version": "4.1.2",
+    "license": "BSD-style",
+    "license_sha256": "3c32b53167c7dae9190c38dab5dd9fe1789c53623ebc7d1babcb29914c5b3f16"
+  },
+  {
+    "package": "image_picker",
+    "version": "1.2.4",
+    "license": "Apache-2.0",
+    "license_sha256": "8e22fae63e4e8ac897f0cb3018ed94ed730b3e5da5d42c6856a26ba524f0fd88"
+  },
+  {
+    "package": "image_picker_android",
+    "version": "0.8.13+25",
+    "license": "Apache-2.0",
+    "license_sha256": "8e22fae63e4e8ac897f0cb3018ed94ed730b3e5da5d42c6856a26ba524f0fd88"
+  },
+  {
+    "package": "image_picker_for_web",
+    "version": "3.1.1",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "image_picker_ios",
+    "version": "0.8.13+15",
+    "license": "Apache-2.0",
+    "license_sha256": "8e22fae63e4e8ac897f0cb3018ed94ed730b3e5da5d42c6856a26ba524f0fd88"
+  },
+  {
+    "package": "image_picker_linux",
+    "version": "0.2.2",
+    "license": "BSD-style",
+    "license_sha256": "89519eca6f7b9529b35bdddd623a58c3af06a88c458dbd6531ddb4675acf75a9"
+  },
+  {
+    "package": "image_picker_macos",
+    "version": "0.2.2+1",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "image_picker_platform_interface",
+    "version": "2.11.2",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "image_picker_windows",
+    "version": "0.2.2",
+    "license": "BSD-style",
+    "license_sha256": "89519eca6f7b9529b35bdddd623a58c3af06a88c458dbd6531ddb4675acf75a9"
+  },
+  {
+    "package": "intl",
+    "version": "0.20.3",
+    "license": "BSD-style",
+    "license_sha256": "7e124af6a556f045cb3a20cafbdaa31602ac2c82cbcb3c3b15faaaf514b06028"
+  },
+  {
+    "package": "jni",
+    "version": "1.1.2",
+    "license": "BSD-style",
+    "license_sha256": "08a004aa8956c3cf3b24f7f69c966247233953e18e6afaa61191ea47b7eb70f6"
+  },
+  {
+    "package": "jni_flutter",
+    "version": "1.0.4+1",
+    "license": "BSD-style",
+    "license_sha256": "b1fcb475d67817411f335ac92872507011e574c4cb29cfdaaf7707b75641932c"
+  },
+  {
+    "package": "jni_util",
+    "version": "1.0.0",
+    "license": "BSD-style",
+    "license_sha256": "b1fcb475d67817411f335ac92872507011e574c4cb29cfdaaf7707b75641932c"
+  },
+  {
+    "package": "just_audio",
+    "version": "0.10.6",
+    "license": "MIT",
+    "license_sha256": "63ce4443e916b27424700d7fe970003add9f54944daf732f2dbcc1d8caf1bbad"
+  },
+  {
+    "package": "just_audio_platform_interface",
+    "version": "4.6.0",
+    "license": "MIT",
+    "license_sha256": "2568490c678ba27cc8a405238637c4ba76adc632232f05dc1c36cbf59381dba4"
+  },
+  {
+    "package": "just_audio_web",
+    "version": "0.4.16",
+    "license": "MIT",
+    "license_sha256": "2568490c678ba27cc8a405238637c4ba76adc632232f05dc1c36cbf59381dba4"
+  },
+  {
+    "package": "leak_tracker",
+    "version": "11.0.2",
+    "license": "BSD-style",
+    "license_sha256": "08a004aa8956c3cf3b24f7f69c966247233953e18e6afaa61191ea47b7eb70f6"
+  },
+  {
+    "package": "leak_tracker_flutter_testing",
+    "version": "3.0.10",
+    "license": "BSD-style",
+    "license_sha256": "08a004aa8956c3cf3b24f7f69c966247233953e18e6afaa61191ea47b7eb70f6"
+  },
+  {
+    "package": "leak_tracker_testing",
+    "version": "3.0.2",
+    "license": "BSD-style",
+    "license_sha256": "08a004aa8956c3cf3b24f7f69c966247233953e18e6afaa61191ea47b7eb70f6"
+  },
+  {
+    "package": "lints",
+    "version": "6.1.0",
+    "license": "BSD-style",
+    "license_sha256": "421fe78c3b5df297f8b4ab2c74f2450a274ee6d245a113091f6b9f90570af193"
+  },
+  {
+    "package": "listen",
+    "version": "1.0.1",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "logging",
+    "version": "1.3.0",
+    "license": "BSD-style",
+    "license_sha256": "dfb09c74e29386cd3e2719f32d4995d59526179753931d31840757c77fbf2791"
+  },
+  {
+    "package": "markdown",
+    "version": "7.3.1",
+    "license": "BSD-style",
+    "license_sha256": "0aa335b5e036b9efbb35ad7a35835cd32e4eb656c08bfe040550a9f6fa84fcc7"
+  },
+  {
+    "package": "matcher",
+    "version": "0.12.20",
+    "license": "BSD-style",
+    "license_sha256": "3c32b53167c7dae9190c38dab5dd9fe1789c53623ebc7d1babcb29914c5b3f16"
+  },
+  {
+    "package": "material_color_utilities",
+    "version": "0.13.0",
+    "license": "Apache-2.0",
+    "license_sha256": "d103f246ef4c18dab8af0c1dcf6a8af884e5cff554da7261a48ac43c17d98f2e"
+  },
+  {
+    "package": "material_ui",
+    "version": "1.10.0",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "meta",
+    "version": "1.18.3",
+    "license": "BSD-style",
+    "license_sha256": "b71519245009a3b8f126196a5408ec031e216e8e0d985085958c6543f82a8a2a"
+  },
+  {
+    "package": "mime",
+    "version": "2.1.0",
+    "license": "BSD-style",
+    "license_sha256": "ff15faa32a2e638107b7789592b14426162a75ba620044ee2340a20ec6ce5e73"
+  },
+  {
+    "package": "objective_c",
+    "version": "9.5.0",
+    "license": "BSD-style",
+    "license_sha256": "1cda25a8de6880c5338de0b4a06ee89e8537c213eb1379c16a4c035bfd198b5c"
+  },
+  {
+    "package": "package_config",
+    "version": "3.0.0",
+    "license": "BSD-style",
+    "license_sha256": "0371d1da6a57fb791db29d29b95333429205f51f3cb2eb3a0c12d91838a38744"
+  },
+  {
+    "package": "path",
+    "version": "1.9.1",
+    "license": "BSD-style",
+    "license_sha256": "3c32b53167c7dae9190c38dab5dd9fe1789c53623ebc7d1babcb29914c5b3f16"
+  },
+  {
+    "package": "path_provider",
+    "version": "2.1.6",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "path_provider_android",
+    "version": "2.3.1",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "path_provider_foundation",
+    "version": "2.6.0",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "path_provider_linux",
+    "version": "2.2.2",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "path_provider_platform_interface",
+    "version": "2.1.3",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "path_provider_windows",
+    "version": "2.3.0",
+    "license": "BSD-style",
+    "license_sha256": "89519eca6f7b9529b35bdddd623a58c3af06a88c458dbd6531ddb4675acf75a9"
+  },
+  {
+    "package": "petitparser",
+    "version": "7.0.2",
+    "license": "MIT",
+    "license_sha256": "d2e8ffdbe89acbc10d5d1f2b03e7dbddf0a9f1742e809176682b62ef3d573b3e"
+  },
+  {
+    "package": "platform",
+    "version": "3.2.0",
+    "license": "BSD-style",
+    "license_sha256": "143839f62c9b7f88143ea9f688361c27050888acde7696b34e04414bd254fafc"
+  },
+  {
+    "package": "plugin_platform_interface",
+    "version": "2.1.8",
+    "license": "BSD-style",
+    "license_sha256": "89519eca6f7b9529b35bdddd623a58c3af06a88c458dbd6531ddb4675acf75a9"
+  },
+  {
+    "package": "pub_semver",
+    "version": "2.2.1",
+    "license": "BSD-style",
+    "license_sha256": "3c32b53167c7dae9190c38dab5dd9fe1789c53623ebc7d1babcb29914c5b3f16"
+  },
+  {
+    "package": "record",
+    "version": "7.1.2",
+    "license": "BSD-style",
+    "license_sha256": "5a21ee0d2585baccfde18aeb045037701172460213db723e9d189ca1922aaf79"
+  },
+  {
+    "package": "record_android",
+    "version": "2.2.0",
+    "license": "BSD-style",
+    "license_sha256": "5a21ee0d2585baccfde18aeb045037701172460213db723e9d189ca1922aaf79"
+  },
+  {
+    "package": "record_ios",
+    "version": "2.1.1",
+    "license": "BSD-style",
+    "license_sha256": "5a21ee0d2585baccfde18aeb045037701172460213db723e9d189ca1922aaf79"
+  },
+  {
+    "package": "record_linux",
+    "version": "2.1.3",
+    "license": "BSD-style",
+    "license_sha256": "5a21ee0d2585baccfde18aeb045037701172460213db723e9d189ca1922aaf79"
+  },
+  {
+    "package": "record_macos",
+    "version": "2.1.1",
+    "license": "BSD-style",
+    "license_sha256": "5a21ee0d2585baccfde18aeb045037701172460213db723e9d189ca1922aaf79"
+  },
+  {
+    "package": "record_platform_interface",
+    "version": "2.1.0",
+    "license": "BSD-style",
+    "license_sha256": "5a21ee0d2585baccfde18aeb045037701172460213db723e9d189ca1922aaf79"
+  },
+  {
+    "package": "record_use",
+    "version": "0.6.0",
+    "license": "BSD-style",
+    "license_sha256": "1cda25a8de6880c5338de0b4a06ee89e8537c213eb1379c16a4c035bfd198b5c"
+  },
+  {
+    "package": "record_web",
+    "version": "2.1.3",
+    "license": "BSD-style",
+    "license_sha256": "5a21ee0d2585baccfde18aeb045037701172460213db723e9d189ca1922aaf79"
+  },
+  {
+    "package": "record_windows",
+    "version": "2.3.0",
+    "license": "BSD-style",
+    "license_sha256": "b0cbe4a6717dc8286d44792bd905fdc49f179b80af8d1543e4194e61766803a3"
+  },
+  {
+    "package": "riverpod",
+    "version": "3.5.0",
+    "license": "MIT",
+    "license_sha256": "757d9c09a9a2a701144328c0fd596234ea287ff62952b39cd22f9ad4caed1171"
+  },
+  {
+    "package": "rxdart",
+    "version": "0.28.0",
+    "license": "Apache-2.0",
+    "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "package": "share_plus",
+    "version": "13.3.1",
+    "license": "BSD-style",
+    "license_sha256": "eb9741a672906ebd01fd9b3bef38f6c82eff250e91149cf404539ee7981079fd"
+  },
+  {
+    "package": "share_plus_platform_interface",
+    "version": "7.2.0",
+    "license": "BSD-style",
+    "license_sha256": "3b38d48befd0af70b892e13d10c9e34679416c24a9277f962629951c64d71f4c"
+  },
+  {
+    "package": "shared_preferences",
+    "version": "2.5.6",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "shared_preferences_android",
+    "version": "2.5.4",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "shared_preferences_foundation",
+    "version": "2.5.7",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "shared_preferences_linux",
+    "version": "2.4.1",
+    "license": "BSD-style",
+    "license_sha256": "89519eca6f7b9529b35bdddd623a58c3af06a88c458dbd6531ddb4675acf75a9"
+  },
+  {
+    "package": "shared_preferences_platform_interface",
+    "version": "2.4.2",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "shared_preferences_web",
+    "version": "2.4.3",
+    "license": "BSD-style",
+    "license_sha256": "89519eca6f7b9529b35bdddd623a58c3af06a88c458dbd6531ddb4675acf75a9"
+  },
+  {
+    "package": "shared_preferences_windows",
+    "version": "2.4.1",
+    "license": "BSD-style",
+    "license_sha256": "89519eca6f7b9529b35bdddd623a58c3af06a88c458dbd6531ddb4675acf75a9"
+  },
+  {
+    "package": "sky_engine",
+    "version": "0.0.0",
+    "license": "MIT",
+    "license_sha256": "3c0040023a5789bf56d6bf41fd44f08b21758523d41f128fb7dd6beb398d1191"
+  },
+  {
+    "package": "source_span",
+    "version": "1.10.2",
+    "license": "BSD-style",
+    "license_sha256": "3c32b53167c7dae9190c38dab5dd9fe1789c53623ebc7d1babcb29914c5b3f16"
+  },
+  {
+    "package": "stack_trace",
+    "version": "1.12.2",
+    "license": "BSD-style",
+    "license_sha256": "ff0b91d4f3c32b25cb6ec84985e8da89b0ba2a2b2f7eef353cda5e5423a20390"
+  },
+  {
+    "package": "state_notifier",
+    "version": "1.0.0",
+    "license": "MIT",
+    "license_sha256": "757d9c09a9a2a701144328c0fd596234ea287ff62952b39cd22f9ad4caed1171"
+  },
+  {
+    "package": "stream_channel",
+    "version": "2.1.4",
+    "license": "BSD-style",
+    "license_sha256": "ff15faa32a2e638107b7789592b14426162a75ba620044ee2340a20ec6ce5e73"
+  },
+  {
+    "package": "string_scanner",
+    "version": "1.4.1",
+    "license": "BSD-style",
+    "license_sha256": "3c32b53167c7dae9190c38dab5dd9fe1789c53623ebc7d1babcb29914c5b3f16"
+  },
+  {
+    "package": "synchronized",
+    "version": "3.6.1",
+    "license": "MIT",
+    "license_sha256": "6d07c6bb60afb906049d507e19fcc4c6b59e35c0dd0f8a7302e87b3fb0576900"
+  },
+  {
+    "package": "term_glyph",
+    "version": "1.2.2",
+    "license": "BSD-style",
+    "license_sha256": "ea97a7558a7bd7cee4e2355f7529e3cbebb0dcbb546ddb9a90f10c9eb6b08da5"
+  },
+  {
+    "package": "test_api",
+    "version": "0.7.12",
+    "license": "BSD-style",
+    "license_sha256": "ff1b9f0df9036c04be424b1e3ce12789bea880ad5ffc3a48e069ae2d40a087a4"
+  },
+  {
+    "package": "typed_data",
+    "version": "1.4.0",
+    "license": "BSD-style",
+    "license_sha256": "ff15faa32a2e638107b7789592b14426162a75ba620044ee2340a20ec6ce5e73"
+  },
+  {
+    "package": "url_launcher",
+    "version": "6.3.3",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "url_launcher_android",
+    "version": "6.3.33",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "url_launcher_ios",
+    "version": "6.4.2",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "url_launcher_linux",
+    "version": "3.2.3",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "url_launcher_macos",
+    "version": "3.2.6",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "url_launcher_platform_interface",
+    "version": "2.3.2",
+    "license": "BSD-style",
+    "license_sha256": "89519eca6f7b9529b35bdddd623a58c3af06a88c458dbd6531ddb4675acf75a9"
+  },
+  {
+    "package": "url_launcher_web",
+    "version": "2.4.3",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "url_launcher_windows",
+    "version": "3.1.6",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "uuid",
+    "version": "4.6.0",
+    "license": "MIT",
+    "license_sha256": "ad3e5523e51004e94ba9ce728805b1b4242dbccdb65e62b523800e35a8a7cfdc"
+  },
+  {
+    "package": "vector_math",
+    "version": "2.4.0",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "vm_service",
+    "version": "15.4.0",
+    "license": "BSD-style",
+    "license_sha256": "ad6a71997da90924b2cfb1fb47ec46537f70faf469efe016168794ae45ed6888"
+  },
+  {
+    "package": "web",
+    "version": "1.1.2",
+    "license": "BSD-style",
+    "license_sha256": "aa913ff50d7542eb8cc35b9f48a80928ac6819ba9057f85d424655e3e8dc271c"
+  },
+  {
+    "package": "webview_flutter",
+    "version": "4.14.1",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "webview_flutter_android",
+    "version": "4.14.1",
+    "license": "BSD-style",
+    "license_sha256": "7fcefafd580b82a90920d32c2365b4c59dfad934f0e1cf9a804def70443877ae"
+  },
+  {
+    "package": "webview_flutter_platform_interface",
+    "version": "2.15.1",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "webview_flutter_wkwebview",
+    "version": "3.27.2",
+    "license": "BSD-style",
+    "license_sha256": "420f7739f169097f0aad1242045169cd643c8f1d94e62866fad265ae4c369b7d"
+  },
+  {
+    "package": "win32",
+    "version": "6.4.0",
+    "license": "BSD-style",
+    "license_sha256": "87ef8bccdd619f2345ba5b9026cf1d6cccb305e36ab83849a8a3af9293abde7e"
+  },
+  {
+    "package": "windows_file_picker",
+    "version": "2.0.1",
+    "license": "MIT",
+    "license_sha256": "12f7222de745bab3710ba88b59f33484ca423aa5e1deac9e56ed946706d5abab"
+  },
+  {
+    "package": "xdg_directories",
+    "version": "1.1.0",
+    "license": "BSD-style",
+    "license_sha256": "89519eca6f7b9529b35bdddd623a58c3af06a88c458dbd6531ddb4675acf75a9"
+  },
+  {
+    "package": "xml",
+    "version": "7.0.1",
+    "license": "MIT",
+    "license_sha256": "0be767174b97278f17da4923a74169e8645631f03ea3d8482ec3523c9b1a0dd3"
+  },
+  {
+    "package": "yaml",
+    "version": "3.1.4",
+    "license": "MIT",
+    "license_sha256": "d47b93335401b052d79a2f5a3710e4cf7b5aed782faedf84d40fbdd6eb934ec7"
+  }
+]

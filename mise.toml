@@ -1,0 +1,4 @@
+[tools]
+# Manter igual ao .fvmrc.
+flutter = "3.47.9"
+java = "temurin-17"

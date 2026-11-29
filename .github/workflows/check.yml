@@ -1,0 +1,42 @@
+name: Check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  flutter:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: jdx/mise-action@v5
+      - run: flutter pub get --enforce-lockfile
+      - run: flutter analyze
+      - name: Functional tests (Linux)
+        if: runner.os == 'Linux'
+        run: flutter test --exclude-tags=golden
+      - name: Full tests and reference goldens (macOS)
+        if: runner.os == 'macOS'
+        run: flutter test
+      - name: Android release build
+        if: runner.os == 'Linux'
+        run: flutter build apk --release
+      - name: iOS simulator build
+        if: runner.os == 'macOS'
+        run: flutter build ios --simulator --debug
+      - name: iOS backup policy tests
+        if: runner.os == 'macOS'
+        run: |
+          device=$(xcrun simctl list devices available --json | python3 -c 'import json,sys; print(next(d["udid"] for ds in json.load(sys.stdin)["devices"].values() for d in ds if d["name"].startswith("iPhone")))')
+          xcodebuild test -workspace ios/Runner.xcworkspace -scheme Runner -destination "platform=iOS Simulator,id=$device" CODE_SIGNING_ALLOWED=NO

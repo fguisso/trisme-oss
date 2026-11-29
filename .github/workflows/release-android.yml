@@ -1,0 +1,75 @@
+name: Release Android
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-android-${{ github.ref }}
+
+jobs:
+  release:
+    name: Build and publish
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: jdx/mise-action@v5
+
+      - name: Resolve version
+        id: version
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          if [[ ! "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            printf 'Invalid release tag: %s\n' "$GITHUB_REF_NAME" >&2
+            exit 1
+          fi
+          if ! grep -Eq "^version: ${version//./\\.}\\+[0-9]+$" pubspec.yaml; then
+            printf 'Tag and pubspec.yaml version must match\n' >&2
+            exit 1
+          fi
+          printf 'name=%s\n' "$version" >> "$GITHUB_OUTPUT"
+
+      - name: Resolve dependencies
+        run: flutter pub get --enforce-lockfile
+
+      - name: Configure Android signing
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+        run: |
+          : "${ANDROID_KEYSTORE_BASE64:?Secret ANDROID_KEYSTORE_BASE64 is not set}"
+          : "${ANDROID_KEYSTORE_PASSWORD:?Secret ANDROID_KEYSTORE_PASSWORD is not set}"
+          : "${ANDROID_KEY_ALIAS:?Secret ANDROID_KEY_ALIAS is not set}"
+
+          umask 077
+          keystore="$RUNNER_TEMP/trisme-release.jks"
+          base64 --decode <<<"$ANDROID_KEYSTORE_BASE64" >"$keystore"
+          printf '%s\n' \
+            "storeFile=$keystore" \
+            "storePassword=$ANDROID_KEYSTORE_PASSWORD" \
+            "keyAlias=$ANDROID_KEY_ALIAS" \
+            "keyPassword=$ANDROID_KEYSTORE_PASSWORD" \
+            >android/key.properties
+
+      - name: Build signed APK
+        env:
+          RELEASE_VERSION: ${{ steps.version.outputs.name }}
+        run: mise run release:android "$RELEASE_VERSION"
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_VERSION: ${{ steps.version.outputs.name }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" \
+            --verify-tag --generate-notes --title "Trisme $RELEASE_VERSION" \
+            "build/app/outputs/flutter-apk/trisme-$RELEASE_VERSION.apk"

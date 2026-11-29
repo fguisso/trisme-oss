@@ -1,0 +1,44 @@
+.dart_tool/
+.flutter-plugins*
+build/
+!.mise/tasks/dev/build/
+android/.gradle/
+android/local.properties
+android/key.properties
+*.keystore
+*.jks
+.idea/
+*.iml
+.work/
+.DS_Store
+.env*
+!.env.example
+mise.local.toml
+coverage/
+
+# Generated golden failure diagnostics
+test/golden/failures/
+
+# Python helper bytecode
+__pycache__/
+
+# Local credentials and release artifacts
+.secrets/
+*.pem
+*.p12
+*.pfx
+*.apk
+*.aab
+auth*.json
+*credentials*.json
+
+# Local device captures, scratch files and SDK overrides
+.codex-attachments/
+screenshots/
+captures/
+*.mobileprovision
+*.provisionprofile
+*.xcuserstate
+*.key
+*.ipa
+*.hprof
