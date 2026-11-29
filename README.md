@@ -16,11 +16,20 @@ Download the signed Android APK from the releases page. [GitHub Releases](https:
 
 ## Screenshots
 
-These screenshots use fictional conversations from the app's UI tests.
+<details>
+<summary>View screenshots</summary>
 
-| Light theme | Dark theme | Conversation sidebar |
+These Android screenshots use fictional data from an offline demo.
+
+| Conversation | Visualize | Skill suggestions |
 | :---: | :---: | :---: |
-| <img src="test/golden/conversation-light.png" width="220" alt="A sample conversation with a code block in the light theme"> | <img src="test/golden/conversation-dark.png" width="220" alt="The same sample conversation in the dark theme"> | <img src="test/golden/session-drawer.png" width="220" alt="The sidebar with a sample recent conversation and shortcuts to Skills and Crons"> |
+| <img src="docs/media/conversation.png" width="220" alt="A conversation with a half-day museum itinerary"> | <img src="docs/media/visualize.png" width="220" alt="An in-chat chart of fictional monthly museum visits in the dark theme"> | <img src="docs/media/skill-suggestions.png" width="220" alt="Suggested skills at the start of a new conversation"> |
+
+| Composer settings | Reasoning | Conversation sidebar |
+| :---: | :---: | :---: |
+| <img src="docs/media/composer-settings.png" width="220" alt="The model and reasoning effort controls opened from the message composer"> | <img src="docs/media/reasoning.png" width="220" alt="The expanded reasoning text under a completed activity in the museum conversation"> | <img src="docs/media/conversation-sidebar.png" width="220" alt="The sidebar with a fictional recent conversation and shortcuts to Skills and Crons"> |
+
+</details>
 
 ## Connecting to Hermes
 
